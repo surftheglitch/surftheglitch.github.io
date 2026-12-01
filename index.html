@@ -56,6 +56,7 @@
     <li><b>200 → 3,000+</b> email subscribers</li>
     <li><b>570+ leads</b> and 20+ deals from an app I built</li>
     <li><b>Full rebrand</b> logo, guide, icon system</li>
+    <li><b>2 mm</b> median fit to factory CAD, for a 3D tent model</li>
     <li><b>4 original games</b> on itch.io</li>
     <li><b>15+ years</b> making brands look good and sell</li>
   </ul>
@@ -63,13 +64,14 @@
     <li><b>200 → 3,000+</b> email subscribers</li>
     <li><b>570+ leads</b> and 20+ deals from an app I built</li>
     <li><b>Full rebrand</b> logo, guide, icon system</li>
+    <li><b>2 mm</b> median fit to factory CAD, for a 3D tent model</li>
     <li><b>4 original games</b> on itch.io</li>
     <li><b>15+ years</b> making brands look good and sell</li>
   </ul>
 </div>
 
 <section class="intro" id="work">
-  <p>Most recently I ran all design and marketing for a growing glamping-tent company, as a one-person department: the rebrand, catalogs, website, ads, email and video. For the past two years I've also been building my own games with an AI production pipeline. I'm looking for a creative role at a game, skate or tech company.</p>
+  <p>Most recently I ran all design and marketing for a growing glamping-tent company, as a one-person department: the rebrand, catalogs, website, ads, email, video and 3D renders. For the past two years I've also been building my own games with an AI production pipeline. I'm looking for a creative role at a game, skate or tech company.</p>
 </section>
 
 <!-- QUIET SIDE -->
@@ -184,6 +186,32 @@
       <figure><a href="assets/img/tt_infog.jpg"><img loading="lazy" src="assets/w/tt_infog.webp" alt="Spec infographic" width="1500" height="1500"></a><figcaption>Spec infographic</figcaption></figure>
       <figure><a href="assets/img/tt_setup1.jpg"><img loading="lazy" src="assets/w/tt_setup1.webp" alt="Asher setup guide page" width="1167" height="1210"></a><figcaption>Asher setup guide</figcaption></figure>
       <figure><a href="assets/img/tt_amz_chair.jpg"><img loading="lazy" src="assets/w/tt_amz_chair.webp" alt="Amazon A+ content for a chair" width="1080" height="1080"></a><figcaption>Amazon A+</figcaption></figure>
+    </div>
+  </article>
+
+  <article class="case" id="asher-3d">
+    <div class="txt">
+      <h3>Asher 3D Model</h3>
+      <p class="meta">Blender · Cycles · factory CAD to a clean, measured model</p>
+      <h4>The ask</h4><p>A walk-around, step-inside 3D view of the Asher tent for its product page. The only 3D source was the factory's engineering file: faceted, not built for the web, with a rain cover welded into the same mesh.</p>
+      <h4>What I made</h4><p>A clean model rebuilt from that file by script, then checked against factory photos detail by detail: the pole sleeves, the corner base plates, the window trim, the back-wall ports and the tub floor. Plus Cycles renders, a 360° turntable and process images.</p>
+      <h4>How</h4><p>AI-directed. I gathered the references, checked every render and called each fix; an AI agent wrote the Blender Python. The script first fitted the canvas to the factory file (a 2 mm median across 33,000 points), then I corrected it wherever the photos showed the CAD was wrong.</p>
+      <h4>Result</h4><p>Marketing renders and a turntable, from one script that can rebuild the tent at other sizes.</p>
+    </div>
+    <div class="shots">
+      <figure class="wide"><a href="assets/img/tt3d_hero.jpg"><img loading="lazy" src="assets/w/tt3d_hero.webp" alt="3D model of the Asher glamping tent, front three-quarter view" width="1500" height="844"></a><figcaption>Asher, Cycles render</figcaption></figure>
+      <figure class="wide reel">
+        <video controls muted loop playsinline preload="none" poster="assets/w/tt3d_turntable.webp" width="1280" height="720">
+          <source src="assets/files/asher_turntable.mp4" type="video/mp4">
+        </video>
+        <figcaption>Walk-around turntable</figcaption>
+      </figure>
+      <figure><a href="assets/img/tt3d_corner.jpg"><img loading="lazy" src="assets/w/tt3d_corner.webp" alt="Close-up of a corner: arch sleeves with black pole patches, and glazed walls" width="1500" height="844"></a><figcaption>Sleeves, poles and glazing</figcaption></figure>
+      <figure><a href="assets/img/tt3d_interior.jpg"><img loading="lazy" src="assets/w/tt3d_interior.webp" alt="Empty interior looking toward the back door, with the tub floor curving up the walls" width="1500" height="844"></a><figcaption>Interior, empty</figcaption></figure>
+      <figure><a href="assets/img/tt3d_heatmap.jpg"><img loading="lazy" src="assets/w/tt3d_heatmap.webp" alt="Heatmap of the canvas showing its distance from the factory file at the fitting stage, almost all blue" width="1500" height="844"></a><figcaption>The fit to the factory file</figcaption></figure>
+      <figure><a href="assets/img/tt3d_wire.jpg"><img loading="lazy" src="assets/w/tt3d_wire.webp" alt="Wireframe of the rebuilt model" width="1500" height="844"></a><figcaption>Script-built topology</figcaption></figure>
+      <figure class="wide"><a href="assets/img/tt3d_stl.jpg"><img loading="lazy" src="assets/w/tt3d_stl.webp" alt="Grey clay renders: the factory CAD beside the rebuilt model" width="1500" height="496"></a><figcaption>Factory CAD in, clean model out</figcaption></figure>
+      <figure class="wide"><a href="assets/img/tt3d_roof.jpg"><img loading="lazy" src="assets/w/tt3d_roof.webp" alt="Before and after: a dent at each roof corner, then fixed" width="1500" height="376"></a><figcaption>Tracking down a dent in every corner</figcaption></figure>
     </div>
   </article>
 </div>
